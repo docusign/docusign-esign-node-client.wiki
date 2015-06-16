@@ -18,24 +18,6 @@
 </dt>
 <dd>
 <div class="description">
-<p>Wrapper for envelope APIs</p>
-</div>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js">components/envelope.js</a>
-<span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js#L6">lineno 6</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="async"><span class="type-signature"></span>async<span class="type-signature"></span></h4>
-</dt>
-<dd>
-<div class="description">
 <p>For working with folders, mostly for searching for envelopes</p>
 </div>
 <dl class="details">
@@ -45,6 +27,24 @@
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/folders.js">components/folders.js</a>
 <span>, </span>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/folders.js#L5">lineno 5</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="async"><span class="type-signature"></span>async<span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Wrapper for envelope APIs</p>
+</div>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js">components/envelope.js</a>
+<span>, </span>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js#L6">lineno 6</a>
 </li>
 </ul></dd>
 </dl>
@@ -522,6 +522,68 @@ Type
 </li>
 </ul></dd>
 </dl>
+</dd>
+<dt>
+<h4 class="name" id="getEnvelopeInfo"><span class="type-signature">&lt;private> </span>getEnvelopeInfo<span class="signature">(apiToken, baseUrl, envelopeId, callback)</span><span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Get information about the specified Envelope.</p>
+</div>
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>apiToken</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>DocuSign API OAuth2 access token.</p></td>
+</tr>
+<tr>
+<td class="name"><code>baseUrl</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>DocuSign API base URL.</p></td>
+</tr>
+<tr>
+<td class="name"><code>envelopeId</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>ID of envelope to get documents from.</p></td>
+</tr>
+<tr>
+<td class="name"><code>callback</code></td>
+<td class="type">
+<span class="param-type">function</span>
+</td>
+<td class="description last"><p>Returns the envelope information in a JSON object. Returned in the form of function(response).</p></td>
+</tr>
+</tbody>
+</table>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js">components/envelope.js</a>
+<span>, </span>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js#L45">lineno 45</a>
+</li>
+</ul></dd>
+</dl>
+<h5>Returns:</h5>
+<div class="param-desc">
+<p>(response)</p>
+</div>
 </dd>
 <dt>
 <h4 class="name" id="getEnvelopeList"><span class="type-signature"></span>getEnvelopeList<span class="signature">(apiToken, baseUrl, fromDate, callback)</span><span class="type-signature"></span></h4>
@@ -1022,7 +1084,7 @@ name - shortcut for planName which is redundant plan.planName. :)</p>
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js">components/envelope.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js#L243">lineno 243</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js#L242">lineno 242</a>
 </li>
 </ul></dd>
 </dl>
@@ -1154,7 +1216,7 @@ attach the Certificate of Completion (CoC) into the returned PDF.</p></td>
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js">components/envelope.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js#L75">lineno 75</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js#L74">lineno 74</a>
 </li>
 </ul></dd>
 </dl>
@@ -1233,7 +1295,7 @@ attach the Certificate of Completion (CoC) into the returned PDF.</p></td>
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js">components/envelope.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js#L103">lineno 103</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js#L102">lineno 102</a>
 </li>
 </ul></dd>
 </dl>
@@ -1408,7 +1470,7 @@ for the envelope sender.</p>
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js">components/envelope.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js#L184">lineno 184</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js#L183">lineno 183</a>
 </li>
 </ul></dd>
 </dl>
@@ -2050,7 +2112,7 @@ https://www.docusign.com/p/RESTAPIGuide/RESTAPIGuide.htm#REST API References/Sen
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js">components/envelope.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js#L146">lineno 146</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js#L145">lineno 145</a>
 </li>
 </ul></dd>
 </dl>
