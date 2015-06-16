@@ -147,24 +147,6 @@ of these methods.  We do not offer encryption or key handling here.</p>
 </ul></dd>
 </dl>
 </dd>
-<dt>
-<h4 class="name" id="util"><span class="type-signature"></span>util<span class="type-signature"></span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>File for combining modules into the main docusign object before exporting.</p>
-</div>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/docusign.js">docusign.js</a>
-<span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/docusign.js#L6">lineno 6</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
 </dl>
 <h3 class="subsection-title">Methods</h3>
 <dl>
@@ -522,68 +504,6 @@ Type
 </li>
 </ul></dd>
 </dl>
-</dd>
-<dt>
-<h4 class="name" id="getEnvelopeInfo"><span class="type-signature">&lt;private> </span>getEnvelopeInfo<span class="signature">(apiToken, baseUrl, envelopeId, callback)</span><span class="type-signature"></span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>Get information about the specified Envelope.</p>
-</div>
-<h5>Parameters:</h5>
-<table class="params">
-<thead>
-<tr>
-<th>Name</th>
-<th>Type</th>
-<th class="last">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="name"><code>apiToken</code></td>
-<td class="type">
-<span class="param-type">string</span>
-</td>
-<td class="description last"><p>DocuSign API OAuth2 access token.</p></td>
-</tr>
-<tr>
-<td class="name"><code>baseUrl</code></td>
-<td class="type">
-<span class="param-type">string</span>
-</td>
-<td class="description last"><p>DocuSign API base URL.</p></td>
-</tr>
-<tr>
-<td class="name"><code>envelopeId</code></td>
-<td class="type">
-<span class="param-type">string</span>
-</td>
-<td class="description last"><p>ID of envelope to get documents from.</p></td>
-</tr>
-<tr>
-<td class="name"><code>callback</code></td>
-<td class="type">
-<span class="param-type">function</span>
-</td>
-<td class="description last"><p>Returns the envelope information in a JSON object. Returned in the form of function(response).</p></td>
-</tr>
-</tbody>
-</table>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js">components/envelope.js</a>
-<span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js#L45">lineno 45</a>
-</li>
-</ul></dd>
-</dl>
-<h5>Returns:</h5>
-<div class="param-desc">
-<p>(response)</p>
-</div>
 </dd>
 <dt>
 <h4 class="name" id="getEnvelopeList"><span class="type-signature"></span>getEnvelopeList<span class="signature">(apiToken, baseUrl, fromDate, callback)</span><span class="type-signature"></span></h4>
