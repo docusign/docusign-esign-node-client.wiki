@@ -1586,36 +1586,49 @@ envelope and getting the embedUrl for the DocuSign envelope configuration view o
 <td class="type">
 <span class="param-type">object[]</span>
 </td>
-<td class="description last"><p>A list of file objects to be uploaded into DS.</p></td>
-</tr>
+<td class="description last"><p>A list of file objects to be uploaded into DS.</p>
+<h6>Properties</h6>
+<table class="params">
+<thead>
 <tr>
-<td class="name"><code>files[].name</code></td>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>name</code></td>
 <td class="type">
 <span class="param-type">string</span>
 </td>
 <td class="description last"><p>The name of the file.</p></td>
 </tr>
 <tr>
-<td class="name"><code>files[].extension</code></td>
+<td class="name"><code>extension</code></td>
 <td class="type">
 <span class="param-type">string</span>
 </td>
 <td class="description last"><p>The extension of the file (e.g. <code>pdf</code>).</p></td>
 </tr>
 <tr>
-<td class="name"><code>files[].url</code></td>
+<td class="name"><code>url</code></td>
 <td class="type">
 <span class="param-type">string</span>
 </td>
 <td class="description last"><p>The URL to download from.</p></td>
 </tr>
 <tr>
-<td class="name"><code>files[].base64</code></td>
+<td class="name"><code>base64</code></td>
 <td class="type">
 <span class="param-type">string</span>
 </td>
 <td class="description last"><p>The base64-encoded buffer of the file.
 contents (<code>files[].url</code> does not need to be set).</p></td>
+</tr>
+</tbody>
+</table>
+</td>
 </tr>
 <tr>
 <td class="name"><code>returnUrl</code></td>
@@ -2078,7 +2091,7 @@ structure { error, request, body }.</p>
 <span class="param-type">array</span>
 </td>
 <td class="description last"><p>Array of JSON objects of templateRoles. For more information please visit:
-<a>https://www.docusign.com/p/RESTAPIGuide/RESTAPIGuide.htm#REST API References/Send an Envelope from a Template.htm%3FTocPath%3DREST%2520API%2520References%7C</a><strong>_</strong>39</p></td>
+https://www.docusign.com/p/RESTAPIGuide/RESTAPIGuide.htm#REST API References/Send an Envelope from a Template.htm%3FTocPath%3DREST%2520API%2520References%7C<strong>_</strong>39</p></td>
 </tr>
 <tr>
 <td class="name"><code>callback</code></td>
@@ -2105,3 +2118,4 @@ structure { error, request, body }.</p>
 </section>
 </div>
 <br>
+<h6><em>Generated with <a href="https://github.com/thlorenz/wicked">wicked</a>.</em></h6>
