@@ -2078,7 +2078,7 @@ structure { error, request, body }.</p>
 <span class="param-type">array</span>
 </td>
 <td class="description last"><p>Array of JSON objects of templateRoles. For more information please visit:
-https://www.docusign.com/p/RESTAPIGuide/RESTAPIGuide.htm#REST API References/Send an Envelope from a Template.htm%3FTocPath%3DREST%2520API%2520References%7C<strong>_</strong>39</p></td>
+<a>https://www.docusign.com/p/RESTAPIGuide/RESTAPIGuide.htm#REST API References/Send an Envelope from a Template.htm%3FTocPath%3DREST%2520API%2520References%7C</a><strong>_</strong>39</p></td>
 </tr>
 <tr>
 <td class="name"><code>callback</code></td>
@@ -2105,4 +2105,3 @@ https://www.docusign.com/p/RESTAPIGuide/RESTAPIGuide.htm#REST API References/Sen
 </section>
 </div>
 <br>
-<h6><em>Generated with <a href="https://github.com/thlorenz/wicked">wicked</a>.</em></h6>
