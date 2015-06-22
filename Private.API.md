@@ -24,6 +24,57 @@ Private
 <h3 class="subsection-title">Methods</h3>
 <dl>
 <dt>
+<h4 class="name" id="getConsoleUrl"><span class="type-signature">&lt;static> </span>getConsoleUrl<span class="signature">(apiToken, baseUrl, callback)</span><span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Gets a list of envelopes starting from the designated date backwards</p>
+</div>
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>apiToken</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>DocuSign API OAuth2 access token.</p></td>
+</tr>
+<tr>
+<td class="name"><code>baseUrl</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>DocuSign API base URL.</p></td>
+</tr>
+<tr>
+<td class="name"><code>callback</code></td>
+<td class="type">
+<span class="param-type">function</span>
+</td>
+<td class="description last"><p>Returned in the form of function(response).</p></td>
+</tr>
+</tbody>
+</table>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js">components/envelopes.js</a>
+<span>, </span>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L108">lineno 108</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
 <h4 class="name" id="getEnvelopeInfo"><span class="type-signature">&lt;static> </span>getEnvelopeInfo<span class="signature">(apiToken, baseUrl, envelopeId, callback)</span><span class="type-signature"></span></h4>
 </dt>
 <dd>
@@ -76,7 +127,705 @@ Private
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js">components/envelope.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js#L110">lineno 110</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js#L111">lineno 111</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="getEnvelopeList"><span class="type-signature">&lt;static> </span>getEnvelopeList<span class="signature">(apiToken, baseUrl, fromDate, callback)</span><span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Gets a list of envelopes that have been created starting from the designated date to the present.</p>
+</div>
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>apiToken</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>DocuSign API OAuth2 access token.</p></td>
+</tr>
+<tr>
+<td class="name"><code>baseUrl</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>DocuSign API base URL.</p></td>
+</tr>
+<tr>
+<td class="name"><code>fromDate</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>Date string.</p></td>
+</tr>
+<tr>
+<td class="name"><code>callback</code></td>
+<td class="type">
+<span class="param-type">function</span>
+</td>
+<td class="description last"><p>Returned in the form of function(err, response).</p></td>
+</tr>
+</tbody>
+</table>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js">components/envelopes.js</a>
+<span>, </span>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L130">lineno 130</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="getRecipients"><span class="type-signature">&lt;static> </span>getRecipients<span class="signature">(apiToken, baseUrl, envelopeId, callback)</span><span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Get a list of recipients for a given <code>envelopeId</code>.</p>
+</div>
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>apiToken</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>DocuSign API OAuth2 access token.</p></td>
+</tr>
+<tr>
+<td class="name"><code>baseUrl</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>DocuSign API base URL.</p></td>
+</tr>
+<tr>
+<td class="name"><code>envelopeId</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>ID of envelope to get list of recipients from.</p></td>
+</tr>
+<tr>
+<td class="name"><code>callback</code></td>
+<td class="type">
+<span class="param-type">function</span>
+</td>
+<td class="description last"><p>Returns the list of recipients in the form of function(response).</p></td>
+</tr>
+</tbody>
+</table>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js">components/envelope.js</a>
+<span>, </span>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js#L318">lineno 318</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="getSignedDocuments"><span class="type-signature">&lt;static> </span>getSignedDocuments<span class="signature">(apiToken, baseUrl, envelopeId, encoding, attachCertificate, callback)</span><span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Get all the signed documents that were in the given envelope.</p>
+</div>
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>apiToken</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>DocuSign API OAuth2 access token.</p></td>
+</tr>
+<tr>
+<td class="name"><code>baseUrl</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>DocuSign API base URL.</p></td>
+</tr>
+<tr>
+<td class="name"><code>envelopeId</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>ID of envelope to get documents from.</p></td>
+</tr>
+<tr>
+<td class="name"><code>encoding</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>Node.js buffer encoding for the returned value.
+Pass <code>null</code> for binary or <code>base64</code> for Base64 encoding.</p></td>
+</tr>
+<tr>
+<td class="name"><code>attachCertificate</code></td>
+<td class="type">
+<span class="param-type">boolean</span>
+</td>
+<td class="description last"><p>A flag to decide whether or not to
+attach the Certificate of Completion (CoC) into the returned PDF.</p></td>
+</tr>
+<tr>
+<td class="name"><code>callback</code></td>
+<td class="type">
+<span class="param-type">function</span>
+</td>
+<td class="description last"><p>Returns the PDF file buffer in the given <code>encoding</code>. Returned in the form of function(response).</p></td>
+</tr>
+</tbody>
+</table>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js">components/envelope.js</a>
+<span>, </span>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js#L142">lineno 142</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="getSignerView"><span class="type-signature">&lt;static> </span>getSignerView<span class="signature">(apiToken, baseUrl, userId, clientUserId, envelopeId, returnUrl, callback)</span><span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Get the URL for the Embedded Signing View.</p>
+</div>
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>apiToken</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>DocuSign API OAuth2 access token.</p></td>
+</tr>
+<tr>
+<td class="name"><code>baseUrl</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>DocuSign API base URL.</p></td>
+</tr>
+<tr>
+<td class="name"><code>userId</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>DocuSign userId.</p></td>
+</tr>
+<tr>
+<td class="name"><code>clientUserId</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>This is required if the signer is an offline signer.</p></td>
+</tr>
+<tr>
+<td class="name"><code>envelopeId</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>ID of envelope to get documents from.</p></td>
+</tr>
+<tr>
+<td class="name"><code>returnUrl</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>URL you want the Embedded View to return to after you have signed the envelope.</p></td>
+</tr>
+<tr>
+<td class="name"><code>callback</code></td>
+<td class="type">
+<span class="param-type">function</span>
+</td>
+<td class="description last"><p>Returns the PDF file buffer in the given <code>encoding</code>. Returned in the form of function(response).</p></td>
+</tr>
+</tbody>
+</table>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js">components/envelope.js</a>
+<span>, </span>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js#L172">lineno 172</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="getTemplateView"><span class="type-signature">&lt;static> </span>getTemplateView<span class="signature">(apiToken, baseUrl, templateId, returnUrl, callback)</span><span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Creates an envelope from a template, and then obtains a view of the newly created envelope
+for the envelope sender.</p>
+</div>
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>apiToken</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>DocuSign API OAuth2 access token.</p></td>
+</tr>
+<tr>
+<td class="name"><code>baseUrl</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>DocuSign API base URL.</p></td>
+</tr>
+<tr>
+<td class="name"><code>templateId</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>ID of template you wish to create an envelope from.</p></td>
+</tr>
+<tr>
+<td class="name"><code>returnUrl</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>URL you want the Embedded View to return to after you have tagged the envelope.</p></td>
+</tr>
+<tr>
+<td class="name"><code>callback</code></td>
+<td class="type">
+<span class="param-type">function</span>
+</td>
+<td class="description last"><p>Returns the Embedded Sending View created from the template. Returned in the form of function(response).</p></td>
+</tr>
+</tbody>
+</table>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js">components/envelope.js</a>
+<span>, </span>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js#L257">lineno 257</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="getView"><span class="type-signature">&lt;static> </span>getView<span class="signature">(apiToken, baseUrl, action, fullName, email, files, returnUrl, event, callback)</span><span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Wrapper function that is designed for high convenience scenario
+where you have all information up front about what action user wants to do
+with the documents, the list of documents &amp; their buffers, etc</p>
+<p>Pass all of that in this convenience function and the API handles both creating the
+envelope and getting the embedUrl for the DocuSign envelope configuration view of the document</p>
+</div>
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>apiToken</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>DocuSign API OAuth2 access token.</p></td>
+</tr>
+<tr>
+<td class="name"><code>baseUrl</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>DocuSign API base URL.</p></td>
+</tr>
+<tr>
+<td class="name"><code>action</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>The DS process to use. Valid values are:
+<code>sign</code> - Only the user signs the envelope.
+<code>send</code> - Recipients selected by the user sign the envelope.
+<code>both</code> - The user and selected recipients sign the envelope.</p></td>
+</tr>
+<tr>
+<td class="name"><code>fullName</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>The full name of the user.</p></td>
+</tr>
+<tr>
+<td class="name"><code>email</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>The email address of the user.</p></td>
+</tr>
+<tr>
+<td class="name"><code>files</code></td>
+<td class="type">
+<span class="param-type">object[]</span>
+</td>
+<td class="description last"><p>A list of file objects to be uploaded into DS.</p>
+<h6>Properties</h6>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>name</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>The name of the file.</p></td>
+</tr>
+<tr>
+<td class="name"><code>extension</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>The extension of the file (e.g. <code>pdf</code>).</p></td>
+</tr>
+<tr>
+<td class="name"><code>url</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>The URL to download from.</p></td>
+</tr>
+<tr>
+<td class="name"><code>base64</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>The base64-encoded buffer of the file.
+contents (<code>files[].url</code> does not need to be set).</p></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="name"><code>returnUrl</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>The URL to be redirected to after the
+DS process is done.</p></td>
+</tr>
+<tr>
+<td class="name"><code>event</code></td>
+<td class="type">
+<span class="param-type">object</span>
+</td>
+<td class="description last"><p>An object with values concerning what happens
+after the DS process is done (e.g. webhook registration). Can be <code>null</code>.</p>
+<h6>Properties</h6>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>platform</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>The name of the calling app.</p></td>
+</tr>
+<tr>
+<td class="name"><code>recipients</code></td>
+<td class="type">
+<span class="param-type">object</span>
+</td>
+<td class="description last"><p>Mirrors DS API Recipients structure
+(note that <code>recipientId</code> will be filled in by this function).</p></td>
+</tr>
+<tr>
+<td class="name"><code>showSignAndReturn</code></td>
+<td class="type">
+<span class="param-type">boolean</span>
+</td>
+<td class="description last"><p>A flag to control whether
+or not to show the Sign &amp; Return popup after the user signs.</p></td>
+</tr>
+<tr>
+<td class="name"><code>eventNotification</code></td>
+<td class="type">
+<span class="param-type">object</span>
+</td>
+<td class="description last"><p>This object mirrors the
+structure of the event notification request in the DS API.</p></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="name"><code>callback</code></td>
+<td class="type">
+<span class="param-type">function</span>
+</td>
+<td class="description last"><p>Returns the response body from DS API
+(this also includes an additional <code>envelopeId</code> field). Returned in the form of function(response).</p></td>
+</tr>
+</tbody>
+</table>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js">components/envelopes.js</a>
+<span>, </span>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L279">lineno 279</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="sendEnvelope"><span class="type-signature">&lt;static> </span>sendEnvelope<span class="signature">(apiToken, baseUrl, recipients, emailSubject, files, callback)</span><span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Request a Signature on a Document.</p>
+</div>
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>apiToken</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>DocuSign API OAuth2 access token.</p></td>
+</tr>
+<tr>
+<td class="name"><code>baseUrl</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>DocuSign API base URL.</p></td>
+</tr>
+<tr>
+<td class="name"><code>recipients</code></td>
+<td class="type">
+<span class="param-type">JSON</span>
+</td>
+<td class="description last"><p>JSON object with recipient information. For more information on how to construct
+a recipient object please visit: <a>https://www.docusign.com/p/RESTAPIGuide/RESTAPIGuide.htm#REST%20API%20References/Recipient Parameter.htm</a></p></td>
+</tr>
+<tr>
+<td class="name"><code>emailSubject</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>Subject of the email sent for the envelope created.</p></td>
+</tr>
+<tr>
+<td class="name"><code>files</code></td>
+<td class="type">
+<span class="param-type">object[]</span>
+</td>
+<td class="description last"><p>A list of file objects to be uploaded into DS.</p></td>
+</tr>
+<tr>
+<td class="name"><code>files[].name</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>The name of the file.</p></td>
+</tr>
+<tr>
+<td class="name"><code>files[].extension</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>The extension of the file (e.g. <code>pdf</code>).</p></td>
+</tr>
+<tr>
+<td class="name"><code>files[].url</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>The URL to download from.</p></td>
+</tr>
+<tr>
+<td class="name"><code>files[].base64</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>The base64-encoded buffer of the file</p></td>
+</tr>
+<tr>
+<td class="name"><code>callback</code></td>
+<td class="type">
+<span class="param-type">function</span>
+</td>
+<td class="description last"><p>Returns the PDF file buffer in the given <code>encoding</code>. Returned in the form of function(response).</p></td>
+</tr>
+</tbody>
+</table>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js">components/envelopes.js</a>
+<span>, </span>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L167">lineno 167</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="sendTemplate"><span class="type-signature">&lt;static> </span>sendTemplate<span class="signature">(apiToken, baseUrl, emailSubject, templateId, templateRoles, callback)</span><span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Request Signature via Template.</p>
+</div>
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>apiToken</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>DocuSign API OAuth2 access token.</p></td>
+</tr>
+<tr>
+<td class="name"><code>baseUrl</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>DocuSign API base URL.</p></td>
+</tr>
+<tr>
+<td class="name"><code>emailSubject</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>The Email Subject of the Envelope created from the Template you wish to send.</p></td>
+</tr>
+<tr>
+<td class="name"><code>templateId</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>ID of template you wish to create an envelope from.</p></td>
+</tr>
+<tr>
+<td class="name"><code>templateRoles</code></td>
+<td class="type">
+<span class="param-type">array</span>
+</td>
+<td class="description last"><p>Array of JSON objects of templateRoles. For more information please visit:
+https://www.docusign.com/p/RESTAPIGuide/RESTAPIGuide.htm#REST API References/Send an Envelope from a Template.htm%3FTocPath%3DREST%2520API%2520References%7C<strong>_</strong>39</p></td>
+</tr>
+<tr>
+<td class="name"><code>callback</code></td>
+<td class="type">
+<span class="param-type">function</span>
+</td>
+<td class="description last"><p>Returns JSON object with envelope information. Returned in the form of function(response).</p></td>
+</tr>
+</tbody>
+</table>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js">components/envelope.js</a>
+<span>, </span>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js#L217">lineno 217</a>
 </li>
 </ul></dd>
 </dl>
