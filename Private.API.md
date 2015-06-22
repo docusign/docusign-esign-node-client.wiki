@@ -76,7 +76,7 @@ Private
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js">components/envelope.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js#L52">lineno 52</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js#L110">lineno 110</a>
 </li>
 </ul></dd>
 </dl>
