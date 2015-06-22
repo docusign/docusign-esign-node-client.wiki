@@ -18,24 +18,6 @@
 </dt>
 <dd>
 <div class="description">
-<p>Wrapper for envelope APIs</p>
-</div>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js">components/envelope.js</a>
-<span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js#L6">lineno 6</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="async"><span class="type-signature"></span>async<span class="type-signature"></span></h4>
-</dt>
-<dd>
-<div class="description">
 <p>For working with folders, mostly for searching for envelopes</p>
 </div>
 <dl class="details">
@@ -50,19 +32,19 @@
 </dl>
 </dd>
 <dt>
-<h4 class="name" id="dsUtils"><span class="type-signature"></span>dsUtils<span class="type-signature"></span></h4>
+<h4 class="name" id="async"><span class="type-signature"></span>async<span class="type-signature"></span></h4>
 </dt>
 <dd>
 <div class="description">
-<p>Wrappers for User APIs</p>
+<p>Wrapper for envelope APIs</p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/users.js">components/users.js</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js">components/envelope.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/users.js#L6">lineno 6</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js#L6">lineno 6</a>
 </li>
 </ul></dd>
 </dl>
@@ -87,6 +69,24 @@
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js">components/admin.js</a>
 <span>, </span>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L8">lineno 8</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="dsUtils"><span class="type-signature"></span>dsUtils<span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Wrappers for User APIs</p>
+</div>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/users.js">components/users.js</a>
+<span>, </span>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/users.js#L6">lineno 6</a>
 </li>
 </ul></dd>
 </dl>
@@ -175,410 +175,6 @@ Type
 <dd>
 <span class="param-type">string</span>
 </dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="getAPIToken"><span class="type-signature"></span>getAPIToken<span class="signature">(email, password, callback)</span><span class="type-signature"></span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>getAPIToken wraps both getLoginInformation and getOauthToken to return a single object
-containing the oAuth Token and baseUrl for future calls.  This is mostly a
-convenience function.</p>
-</div>
-<h5>Parameters:</h5>
-<table class="params">
-<thead>
-<tr>
-<th>Name</th>
-<th>Type</th>
-<th class="last">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="name"><code>email</code></td>
-<td class="type">
-<span class="param-type">string</span>
-</td>
-<td class="description last"><p>Email address of the DocuSign user.</p></td>
-</tr>
-<tr>
-<td class="name"><code>password</code></td>
-<td class="type">
-<span class="param-type">string</span>
-</td>
-<td class="description last"><p>Password of the DocuSign user.</p></td>
-</tr>
-<tr>
-<td class="name"><code>callback</code></td>
-<td class="type">
-<span class="param-type">function</span>
-</td>
-<td class="description last"><p>Returned in the form of function(err, response).</p></td>
-</tr>
-</tbody>
-</table>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/auth.js">components/auth.js</a>
-<span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/auth.js#L87">lineno 87</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="getApiUrl"><span class="type-signature"></span>getApiUrl<span class="signature">()</span><span class="type-signature"> &rarr; {string}</span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>Provides an environment specific URL for the highest level API calls</p>
-</div>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/dsUtils.js">dsUtils.js</a>
-<span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/dsUtils.js#L42">lineno 42</a>
-</li>
-</ul></dd>
-</dl>
-<h5>Returns:</h5>
-<dl>
-<dt>
-Type
-</dt>
-<dd>
-<span class="param-type">string</span>
-</dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="getHeaders"><span class="type-signature"></span>getHeaders<span class="signature">(token)</span><span class="type-signature"> &rarr; {Object}</span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>Formats and return an authorization header with the given oAuth token</p>
-</div>
-<h5>Parameters:</h5>
-<table class="params">
-<thead>
-<tr>
-<th>Name</th>
-<th>Type</th>
-<th class="last">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="name"><code>token</code></td>
-<td class="type">
-</td>
-<td class="description last"></td>
-</tr>
-</tbody>
-</table>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/dsUtils.js">dsUtils.js</a>
-<span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/dsUtils.js#L53">lineno 53</a>
-</li>
-</ul></dd>
-</dl>
-<h5>Returns:</h5>
-<dl>
-<dt>
-Type
-</dt>
-<dd>
-<span class="param-type">Object</span>
-</dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="getLoginInfo"><span class="type-signature"></span>getLoginInfo<span class="signature">(email, password, callback)</span><span class="type-signature"></span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>Gets login information for the default account/organization.</p>
-</div>
-<h5>Parameters:</h5>
-<table class="params">
-<thead>
-<tr>
-<th>Name</th>
-<th>Type</th>
-<th class="last">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="name"><code>email</code></td>
-<td class="type">
-<span class="param-type">string</span>
-</td>
-<td class="description last"><p>Email address of the DocuSign user.</p></td>
-</tr>
-<tr>
-<td class="name"><code>password</code></td>
-<td class="type">
-<span class="param-type">string</span>
-</td>
-<td class="description last"><p>Password of the DocuSign user.</p></td>
-</tr>
-<tr>
-<td class="name"><code>callback</code></td>
-<td class="type">
-<span class="param-type">function</span>
-</td>
-<td class="description last"><p>Returned in the form of function(err, response).</p></td>
-</tr>
-</tbody>
-</table>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/auth.js">components/auth.js</a>
-<span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/auth.js#L21">lineno 21</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="getOauthToken"><span class="type-signature"></span>getOauthToken<span class="signature">(email, password, baseUrl, callback)</span><span class="type-signature"></span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>Gets an oAuth Token for given username &amp; password that can be used to access
-the DocuSign API on subsequent calls instead of using the password repeatedly.</p>
-</div>
-<h5>Parameters:</h5>
-<table class="params">
-<thead>
-<tr>
-<th>Name</th>
-<th>Type</th>
-<th class="last">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="name"><code>email</code></td>
-<td class="type">
-<span class="param-type">string</span>
-</td>
-<td class="description last"><p>Email address of the DocuSign user.</p></td>
-</tr>
-<tr>
-<td class="name"><code>password</code></td>
-<td class="type">
-<span class="param-type">string</span>
-</td>
-<td class="description last"><p>Password of the DocuSign user.</p></td>
-</tr>
-<tr>
-<td class="name"><code>baseUrl</code></td>
-<td class="type">
-<span class="param-type">string</span>
-</td>
-<td class="description last"><p>DocuSign API base URL.</p></td>
-</tr>
-<tr>
-<td class="name"><code>callback</code></td>
-<td class="type">
-<span class="param-type">function</span>
-</td>
-<td class="description last"><p>Returned in the form of function(err, response).</p></td>
-</tr>
-</tbody>
-</table>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/auth.js">components/auth.js</a>
-<span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/auth.js#L55">lineno 55</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="makeRequest"><span class="type-signature"></span>makeRequest<span class="signature">(apiName, options, logResponse, callback)</span><span class="type-signature"></span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>Helper function for making web requests to DocuSign</p>
-</div>
-<h5>Parameters:</h5>
-<table class="params">
-<thead>
-<tr>
-<th>Name</th>
-<th>Type</th>
-<th class="last">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="name"><code>apiName</code></td>
-<td class="type">
-</td>
-<td class="description last"><p>name of the API to be requested</p></td>
-</tr>
-<tr>
-<td class="name"><code>options</code></td>
-<td class="type">
-</td>
-<td class="description last"><p>options for the request</p></td>
-</tr>
-<tr>
-<td class="name"><code>logResponse</code></td>
-<td class="type">
-</td>
-<td class="description last"><p>flag indicating whether the response object should be echoed to the logs</p></td>
-</tr>
-<tr>
-<td class="name"><code>callback</code></td>
-<td class="type">
-</td>
-<td class="description last"></td>
-</tr>
-</tbody>
-</table>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/dsUtils.js">dsUtils.js</a>
-<span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/dsUtils.js#L67">lineno 67</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="revokeOauthToken"><span class="type-signature"></span>revokeOauthToken<span class="signature">(token, baseUrl, callback)</span><span class="type-signature"></span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>Revoke the given DocuSign OAuth2 <code>token</code>.</p>
-</div>
-<h5>Parameters:</h5>
-<table class="params">
-<thead>
-<tr>
-<th>Name</th>
-<th>Type</th>
-<th class="last">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="name"><code>token</code></td>
-<td class="type">
-<span class="param-type">string</span>
-</td>
-<td class="description last"><p>The DocuSign OAuth2 token to revoke.</p></td>
-</tr>
-<tr>
-<td class="name"><code>baseUrl</code></td>
-<td class="type">
-<span class="param-type">string</span>
-</td>
-<td class="description last"><p>DocuSign API base URL.</p></td>
-</tr>
-<tr>
-<td class="name"><code>callback</code></td>
-<td class="type">
-<span class="param-type">function</span>
-</td>
-<td class="description last"><p>Returned in the form of function(err, response).</p></td>
-</tr>
-</tbody>
-</table>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/auth.js">components/auth.js</a>
-<span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/auth.js#L134">lineno 134</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="sendMultipart"><span class="type-signature"></span>sendMultipart<span class="signature">(mpUrl, mpHeaders, parts, callback)</span><span class="type-signature"></span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>This function constructs and sends a multipart request.</p>
-<p><code>mpUrl</code> is a string containing the URL where the multipart request
-will be made to.</p>
-<p><code>mpHeaders</code> is an object that contains HTTP headers for the whole
-request. These will be combined with the appropriate Content-Type (CT)
-header, so providing the CT header is not required.</p>
-<p><code>parts</code> is a list of objects of structure { headers, body }
--&gt; where <code>headers</code> is an object of HTTP headers and values.
--&gt; where <code>body</code> is a string or Node.js stream object.</p>
-<p>Returns into <code>callback</code> with the expected <code>request</code> parameters of
-structure { error, request, body }.</p>
-</div>
-<h5>Parameters:</h5>
-<table class="params">
-<thead>
-<tr>
-<th>Name</th>
-<th>Type</th>
-<th class="last">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="name"><code>mpUrl</code></td>
-<td class="type">
-</td>
-<td class="description last"></td>
-</tr>
-<tr>
-<td class="name"><code>mpHeaders</code></td>
-<td class="type">
-</td>
-<td class="description last"></td>
-</tr>
-<tr>
-<td class="name"><code>parts</code></td>
-<td class="type">
-</td>
-<td class="description last"></td>
-</tr>
-<tr>
-<td class="name"><code>callback</code></td>
-<td class="type">
-</td>
-<td class="description last"></td>
-</tr>
-</tbody>
-</table>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/dsUtils.js">dsUtils.js</a>
-<span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/dsUtils.js#L145">lineno 145</a>
-</li>
-</ul></dd>
 </dl>
 </dd>
 </dl>
