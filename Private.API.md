@@ -221,6 +221,33 @@ Type
 </dl>
 </dd>
 <dt>
+<h4 class="name" id="exports.generateNewGuid"><span class="type-signature">&lt;static> </span>exports.generateNewGuid<span class="signature">()</span><span class="type-signature"> &rarr; {string}</span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Creates guids for use with when creating new users</p>
+</div>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/dsUtils.js">dsUtils.js</a>
+<span>, </span>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/dsUtils.js#L31">lineno 31</a>
+</li>
+</ul></dd>
+</dl>
+<h5>Returns:</h5>
+<dl>
+<dt>
+Type
+</dt>
+<dd>
+<span class="param-type">string</span>
+</dd>
+</dl>
+</dd>
+<dt>
 <h4 class="name" id="exports.getAPIToken"><span class="type-signature">&lt;static> </span>exports.getAPIToken<span class="signature">(email, password, callback)</span><span class="type-signature"></span></h4>
 </dt>
 <dd>
@@ -286,7 +313,7 @@ convenience function.</p>
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/dsUtils.js">dsUtils.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/dsUtils.js#L44">lineno 44</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/dsUtils.js#L46">lineno 46</a>
 </li>
 </ul></dd>
 </dl>
@@ -331,7 +358,7 @@ Type
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/dsUtils.js">dsUtils.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/dsUtils.js#L57">lineno 57</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/dsUtils.js#L59">lineno 59</a>
 </li>
 </ul></dd>
 </dl>
@@ -504,7 +531,7 @@ the DocuSign API on subsequent calls instead of using the password repeatedly.</
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/dsUtils.js">dsUtils.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/dsUtils.js#L73">lineno 73</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/dsUtils.js#L75">lineno 75</a>
 </li>
 </ul></dd>
 </dl>
@@ -568,7 +595,7 @@ structure { error, request, body }.</p>
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/dsUtils.js">dsUtils.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/dsUtils.js#L153">lineno 153</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/dsUtils.js#L155">lineno 155</a>
 </li>
 </ul></dd>
 </dl>

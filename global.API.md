@@ -148,36 +148,6 @@ of these methods.  We do not offer encryption or key handling here.</p>
 </dl>
 </dd>
 </dl>
-<h3 class="subsection-title">Methods</h3>
-<dl>
-<dt>
-<h4 class="name" id="generateNewGuid"><span class="type-signature"></span>generateNewGuid<span class="signature">()</span><span class="type-signature"> &rarr; {string}</span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>Creates guids for use with when creating new users</p>
-</div>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/dsUtils.js">dsUtils.js</a>
-<span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/dsUtils.js#L29">lineno 29</a>
-</li>
-</ul></dd>
-</dl>
-<h5>Returns:</h5>
-<dl>
-<dt>
-Type
-</dt>
-<dd>
-<span class="param-type">string</span>
-</dd>
-</dl>
-</dd>
-</dl>
 </article>
 </section>
 </div>
