@@ -13,7 +13,7 @@ var integratorKey 		    = "***", //Integrator Key associated with your DocuSign 
 		docusignEnv		    = "***", //DocuSign Environment generally demo for testing purposes
 		fullName		    = "***", //Recipient's Full Name
 		recipientEmail		= "***", //Recipient's Email
-		templateId		= "***", //ID of the Template you with to create the Envelope with
+		templateId		    = "***", //ID of the Template you with to create the Envelope with
 		templateRoleName	= "***"; //Role Name of the Template
 
 var templateRoles = [{
