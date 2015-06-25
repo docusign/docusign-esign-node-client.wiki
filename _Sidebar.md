@@ -3,7 +3,6 @@
 #### API
 
 - [[Admin|Admin.API]]
-- [[Envelope|Envelope.API]]
 - [[Envelopes|Envelopes.API]]
 - [[Folders|Folders.API]]
 - [[Private|Private.API]]

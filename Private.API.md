@@ -16,7 +16,7 @@ Private
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/docusign.js">docusign.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/docusign.js#L31">lineno 31</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/docusign.js#L26">lineno 26</a>
 </li>
 </ul></dd>
 </dl>
