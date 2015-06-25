@@ -45,25 +45,25 @@ async.waterfall([
 	},
 
 	function sendTemplate(client, next){
-    client.envelopes.sendEnvelope('Sent from a Template', templateId, templateRoles, function(err, response){
-      if(response.error){
-      	console.log('Error: ' + response.error);
-      	return;
-      }
-      console.log('The envelope information of the created envelope is: \n' + JSON.stringify(response));
-      next(null, client);
-    });
-  },
+      client.envelopes.sendEnvelope('Sent from a Template', templateId, templateRoles, function(err, response){
+        if(response.error){
+      	  console.log('Error: ' + response.error);
+      	  return;
+        }
+        console.log('The envelope information of the created envelope is: \n' + JSON.stringify(response));
+        next(null, client);
+      });
+    },
 
-  function logOut(client, next){
-    client.logOut(function(err, response){
-      if(!err){
-      	next(null);	
-      } else {
-      	console.log(err);
-      }
-    });
-  },
+    function logOut(client, next){
+      client.logOut(function(err, response){
+        if(!err){
+      	  next(null);	
+        } else {
+      	  console.log(err);
+        }
+      });
+    },
 
 ]);
 ```
