@@ -832,7 +832,7 @@ envelopes.</p></td>
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/folders.js">components/folders.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/folders.js#L59">lineno 59</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/folders.js#L58">lineno 58</a>
 </li>
 </ul></dd>
 </dl>
@@ -1789,7 +1789,7 @@ search term.</p></td>
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/folders.js">components/folders.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/folders.js#L104">lineno 104</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/folders.js#L103">lineno 103</a>
 </li>
 </ul></dd>
 </dl>
