@@ -14,24 +14,6 @@
 <h3 class="subsection-title">Members</h3>
 <dl>
 <dt>
-<h4 class="name" id="dsUtils"><span class="type-signature"></span>dsUtils<span class="type-signature"></span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>Wrappers for User APIs</p>
-</div>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/users.js">components/users.js</a>
-<span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/users.js#L6">lineno 6</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
 <h4 class="name" id="dsUtils"><span class="type-signature"></span>dsUtils<span class="type-signature"> :exports</span></h4>
 </dt>
 <dd>
@@ -51,62 +33,6 @@
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js">components/admin.js</a>
 <span>, </span>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L8">lineno 8</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="fs"><span class="type-signature"></span>fs<span class="type-signature"></span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>Utility functions used across DocuSign NPM package</p>
-</div>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/dsUtils.js">dsUtils.js</a>
-<span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/dsUtils.js#L7">lineno 7</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="querystring"><span class="type-signature"></span>querystring<span class="type-signature"></span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>Wrapper for authentication needs including user login info and token handling.</p>
-<p>NOTE: Does not provide protection of token.  Tokens need to be stored carefully by the consumer
-of these methods.  We do not offer encryption or key handling here.</p>
-</div>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/auth.js">components/auth.js</a>
-<span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/auth.js#L9">lineno 9</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="streamifier"><span class="type-signature"></span>streamifier<span class="type-signature"></span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>Wrapper dealing with DS views APIs</p>
-</div>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js">components/envelopes.js</a>
-<span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L6">lineno 6</a>
 </li>
 </ul></dd>
 </dl>

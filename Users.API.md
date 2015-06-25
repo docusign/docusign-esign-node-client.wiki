@@ -62,7 +62,7 @@ Users
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/users.js">components/users.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/users.js#L19">lineno 19</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/users.js#L16">lineno 16</a>
 </li>
 </ul></dd>
 </dl>
@@ -106,7 +106,7 @@ Users
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/users.js">components/users.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/users.js#L31">lineno 31</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/users.js#L28">lineno 28</a>
 </li>
 </ul></dd>
 </dl>
@@ -150,7 +150,7 @@ Users
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/users.js">components/users.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/users.js#L44">lineno 44</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/users.js#L41">lineno 41</a>
 </li>
 </ul></dd>
 </dl>

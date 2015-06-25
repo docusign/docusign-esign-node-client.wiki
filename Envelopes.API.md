@@ -55,7 +55,7 @@ Envelopes
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js">components/envelopes.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L22">lineno 22</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L20">lineno 20</a>
 </li>
 </ul></dd>
 </dl>
@@ -99,7 +99,7 @@ Envelopes
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js">components/envelopes.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L34">lineno 34</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L32">lineno 32</a>
 </li>
 </ul></dd>
 </dl>
@@ -274,7 +274,7 @@ structure of the event notification request in the DS API.</p></td>
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js">components/envelopes.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L74">lineno 74</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L72">lineno 72</a>
 </li>
 </ul></dd>
 </dl>
@@ -361,7 +361,7 @@ a recipient object please visit: <a>https://www.docusign.com/p/RESTAPIGuide/REST
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js">components/envelopes.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L93">lineno 93</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L91">lineno 91</a>
 </li>
 </ul></dd>
 </dl>
