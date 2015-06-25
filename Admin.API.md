@@ -90,7 +90,7 @@ Admin
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js">components/admin.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L50">lineno 50</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L45">lineno 45</a>
 </li>
 </ul></dd>
 </dl>
@@ -134,7 +134,7 @@ Admin
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js">components/admin.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L63">lineno 63</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L58">lineno 58</a>
 </li>
 </ul></dd>
 </dl>
@@ -171,7 +171,7 @@ Admin
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js">components/admin.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L21">lineno 21</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L16">lineno 16</a>
 </li>
 </ul></dd>
 </dl>
@@ -211,7 +211,7 @@ name - shortcut for planName which is redundant plan.planName. :)</p>
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js">components/admin.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L92">lineno 92</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L87">lineno 87</a>
 </li>
 </ul></dd>
 </dl>
@@ -248,7 +248,7 @@ name - shortcut for planName which is redundant plan.planName. :)</p>
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js">components/admin.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L75">lineno 75</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L70">lineno 70</a>
 </li>
 </ul></dd>
 </dl>
@@ -285,7 +285,7 @@ name - shortcut for planName which is redundant plan.planName. :)</p>
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js">components/admin.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L33">lineno 33</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L28">lineno 28</a>
 </li>
 </ul></dd>
 </dl>
