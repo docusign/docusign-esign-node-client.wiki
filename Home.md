@@ -7,7 +7,7 @@ var docusign = require('docusign');
 var async = require('async');
 
 
-var integratorKey 		      = "***", //Integrator Key associated with your DocuSign Integration
+var integratorKey 		    = "***", //Integrator Key associated with your DocuSign Integration
 		email 		        = "***", //Email for your DocuSign Account
 		password	        = "***", //Password for your DocuSign Account
 		docusignEnv		= "***", //DocuSign Environment generally demo for testing purposes
