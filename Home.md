@@ -23,9 +23,9 @@ var templateRoles = [{
 }]
 
 async.waterfall([
-        //**********************************************************************************
-        // Step 1 - Initialize DocuSign Object with Integratory Key and Desired Environment
-        //**********************************************************************************
+    //**********************************************************************************
+    // Step 1 - Initialize DocuSign Object with Integratory Key and Desired Environment
+    //**********************************************************************************
 	function init(next){
 		docusign.init(integratorKey, docusignEnv, debug, function(response){
 			if(response.message === 'succesfully initialized'){
@@ -36,9 +36,9 @@ async.waterfall([
 		});
 	},
 
-        //**********************************************************************************
-        // Step 2 - Create a DocuSign Client Object
-        //**********************************************************************************
+    //**********************************************************************************
+    // Step 2 - Create a DocuSign Client Object
+    //**********************************************************************************
 	function createClient(next){
 		docusign.client(email, password, function(response){
 			if('error' in response){
@@ -49,9 +49,9 @@ async.waterfall([
 		});
 	},
 
-        //**********************************************************************************
-        // Step 3 - Request Signature via Template
-        //**********************************************************************************
+    //**********************************************************************************
+    // Step 3 - Request Signature via Template
+    //**********************************************************************************
 	function sendTemplate(client, next){
       client.envelopes.sendEnvelope('Sent from a Template', templateId, templateRoles, function(err, response){
         if(response.error){
