@@ -157,7 +157,7 @@ Type
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js">components/admin.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L175">lineno 175</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L167">lineno 167</a>
 </li>
 </ul></dd>
 </dl>
@@ -215,7 +215,7 @@ Type
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js">components/admin.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L213">lineno 213</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L205">lineno 205</a>
 </li>
 </ul></dd>
 </dl>
@@ -941,7 +941,7 @@ envelopes.</p></td>
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js">components/admin.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L120">lineno 120</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L112">lineno 112</a>
 </li>
 </ul></dd>
 </dl>
@@ -995,7 +995,7 @@ name - shortcut for planName which is redundant plan.planName. :)</p>
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js">components/admin.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L274">lineno 274</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L266">lineno 266</a>
 </li>
 </ul></dd>
 </dl>
@@ -1373,7 +1373,7 @@ attach the Certificate of Completion (CoC) into the returned PDF.</p></td>
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js">components/admin.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L243">lineno 243</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L235">lineno 235</a>
 </li>
 </ul></dd>
 </dl>
@@ -1490,7 +1490,7 @@ for the envelope sender.</p>
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js">components/admin.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L144">lineno 144</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L136">lineno 136</a>
 </li>
 </ul></dd>
 </dl>

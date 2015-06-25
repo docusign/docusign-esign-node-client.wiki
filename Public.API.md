@@ -24,62 +24,7 @@ Public
 <h3 class="subsection-title">Methods</h3>
 <dl>
 <dt>
-<h4 class="name" id="Adds custom properties to plan object before sending it to the callback
-envelopesLeft - calculated
-name - shortcut for planName which is redundant plan.planName. :)"><span class="type-signature">&lt;static> </span>Adds custom properties to plan object before sending it to the callback
-envelopesLeft - calculated
-name - shortcut for planName which is redundant plan.planName. :)<span class="signature">(apiToken, baseUrl, callback)</span><span class="type-signature"></span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>Get the billing plan info for DS account with the given <code>apiToken</code>.</p>
-</div>
-<h5>Parameters:</h5>
-<table class="params">
-<thead>
-<tr>
-<th>Name</th>
-<th>Type</th>
-<th class="last">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="name"><code>apiToken</code></td>
-<td class="type">
-<span class="param-type">string</span>
-</td>
-<td class="description last"><p>DocuSign API OAuth2 access token.</p></td>
-</tr>
-<tr>
-<td class="name"><code>baseUrl</code></td>
-<td class="type">
-<span class="param-type">string</span>
-</td>
-<td class="description last"><p>DocuSign API base URL.</p></td>
-</tr>
-<tr>
-<td class="name"><code>callback</code></td>
-<td class="type">
-<span class="param-type">function</span>
-</td>
-<td class="description last"><p>Returned in the form of function(response).</p></td>
-</tr>
-</tbody>
-</table>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js">components/admin.js</a>
-<span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L89">lineno 89</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="addUsers"><span class="type-signature">&lt;static> </span>addUsers<span class="signature">(apiToken, baseUrl, usersToAdd, callback)</span><span class="type-signature"></span></h4>
+<h4 class="name" id="addUsers"><span class="type-signature">&lt;static> </span>addUsers<span class="signature">(usersToAdd, callback)</span><span class="type-signature"></span></h4>
 </dt>
 <dd>
 <div class="description">
@@ -95,20 +40,6 @@ name - shortcut for planName which is redundant plan.planName. :)<span class="si
 </tr>
 </thead>
 <tbody>
-<tr>
-<td class="name"><code>apiToken</code></td>
-<td class="type">
-<span class="param-type">string</span>
-</td>
-<td class="description last"><p>DocuSign API OAuth2 access token.</p></td>
-</tr>
-<tr>
-<td class="name"><code>baseUrl</code></td>
-<td class="type">
-<span class="param-type">string</span>
-</td>
-<td class="description last"><p>DocuSign API base URL.</p></td>
-</tr>
 <tr>
 <td class="name"><code>usersToAdd</code></td>
 <td class="type">
@@ -159,13 +90,13 @@ name - shortcut for planName which is redundant plan.planName. :)<span class="si
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js">components/admin.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L56">lineno 56</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L50">lineno 50</a>
 </li>
 </ul></dd>
 </dl>
 </dd>
 <dt>
-<h4 class="name" id="deleteUsers"><span class="type-signature">&lt;static> </span>deleteUsers<span class="signature">(apiToken, baseUrl, usersToDelete, callback)</span><span class="type-signature"></span></h4>
+<h4 class="name" id="deleteUsers"><span class="type-signature">&lt;static> </span>deleteUsers<span class="signature">(usersToDelete, callback)</span><span class="type-signature"></span></h4>
 </dt>
 <dd>
 <div class="description">
@@ -181,20 +112,6 @@ name - shortcut for planName which is redundant plan.planName. :)<span class="si
 </tr>
 </thead>
 <tbody>
-<tr>
-<td class="name"><code>apiToken</code></td>
-<td class="type">
-<span class="param-type">string</span>
-</td>
-<td class="description last"><p>DS API OAuth2 access token.</p></td>
-</tr>
-<tr>
-<td class="name"><code>baseUrl</code></td>
-<td class="type">
-<span class="param-type">string</span>
-</td>
-<td class="description last"><p>DS API base URL.</p></td>
-</tr>
 <tr>
 <td class="name"><code>usersToDelete</code></td>
 <td class="type">
@@ -217,7 +134,7 @@ name - shortcut for planName which is redundant plan.planName. :)<span class="si
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js">components/admin.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L71">lineno 71</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L63">lineno 63</a>
 </li>
 </ul></dd>
 </dl>
@@ -448,7 +365,7 @@ envelopes.</p></td>
 </dl>
 </dd>
 <dt>
-<h4 class="name" id="getOrgAccountInfo"><span class="type-signature">&lt;static> </span>getOrgAccountInfo<span class="signature">(accountId, apiToken, callback)</span><span class="type-signature"></span></h4>
+<h4 class="name" id="getOrgAccountInfo"><span class="type-signature">&lt;static> </span>getOrgAccountInfo<span class="signature">(callback)</span><span class="type-signature"></span></h4>
 </dt>
 <dd>
 <div class="description">
@@ -465,18 +382,58 @@ envelopes.</p></td>
 </thead>
 <tbody>
 <tr>
-<td class="name"><code>accountId</code></td>
+<td class="name"><code>callback</code></td>
 <td class="type">
-<span class="param-type">string</span>
+<span class="param-type">function</span>
 </td>
-<td class="description last"><p>DocuSign AccountId.</p></td>
+<td class="description last"><p>Returned in the form of function(response).</p></td>
 </tr>
+</tbody>
+</table>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js">components/admin.js</a>
+<span>, </span>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L21">lineno 21</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="getPlan"><span class="type-signature">&lt;static> </span>getPlan<span class="signature">(apiToken, baseUrl, callback)</span><span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Get the billing plan info for DS account with the given <code>apiToken</code>.</p>
+<p>Adds custom properties to plan object before sending it to the callback
+envelopesLeft - calculated
+name - shortcut for planName which is redundant plan.planName. :)</p>
+</div>
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
 <tr>
 <td class="name"><code>apiToken</code></td>
 <td class="type">
 <span class="param-type">string</span>
 </td>
 <td class="description last"><p>DocuSign API OAuth2 access token.</p></td>
+</tr>
+<tr>
+<td class="name"><code>baseUrl</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>DocuSign API base URL.</p></td>
 </tr>
 <tr>
 <td class="name"><code>callback</code></td>
@@ -493,7 +450,7 @@ envelopes.</p></td>
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js">components/admin.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L23">lineno 23</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L96">lineno 96</a>
 </li>
 </ul></dd>
 </dl>
@@ -801,7 +758,7 @@ attach the Certificate of Completion (CoC) into the returned PDF.</p></td>
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js">components/admin.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L85">lineno 85</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L77">lineno 77</a>
 </li>
 </ul></dd>
 </dl>
@@ -859,7 +816,7 @@ for the envelope sender.</p>
 </dl>
 </dd>
 <dt>
-<h4 class="name" id="getUserList"><span class="type-signature">&lt;static> </span>getUserList<span class="signature">(apiToken, baseUrl, callback)</span><span class="type-signature"></span></h4>
+<h4 class="name" id="getUserList"><span class="type-signature">&lt;static> </span>getUserList<span class="signature">(callback)</span><span class="type-signature"></span></h4>
 </dt>
 <dd>
 <div class="description">
@@ -876,20 +833,6 @@ for the envelope sender.</p>
 </thead>
 <tbody>
 <tr>
-<td class="name"><code>apiToken</code></td>
-<td class="type">
-<span class="param-type">string</span>
-</td>
-<td class="description last"><p>DocuSign API OAuth2 access token.</p></td>
-</tr>
-<tr>
-<td class="name"><code>baseUrl</code></td>
-<td class="type">
-<span class="param-type">string</span>
-</td>
-<td class="description last"><p>DocuSign API base URL.</p></td>
-</tr>
-<tr>
 <td class="name"><code>callback</code></td>
 <td class="type">
 <span class="param-type">function</span>
@@ -904,7 +847,7 @@ for the envelope sender.</p>
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js">components/admin.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L37">lineno 37</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/admin.js#L33">lineno 33</a>
 </li>
 </ul></dd>
 </dl>
