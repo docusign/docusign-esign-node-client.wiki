@@ -18,24 +18,6 @@
 </dt>
 <dd>
 <div class="description">
-<p>Wrapper for envelope APIs</p>
-</div>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js">components/envelope.js</a>
-<span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js#L6">lineno 6</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="async"><span class="type-signature"></span>async<span class="type-signature"></span></h4>
-</dt>
-<dd>
-<div class="description">
 <p>For working with folders, mostly for searching for envelopes</p>
 </div>
 <dl class="details">

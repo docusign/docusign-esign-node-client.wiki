@@ -605,7 +605,7 @@ structure { error, request, body }.</p>
 </dt>
 <dd>
 <div class="description">
-<p>Gets a list of envelopes starting from the designated date backwards</p>
+<p>Gets the DocuSign Embedded Dashboard view</p>
 </div>
 <h5>Parameters:</h5>
 <table class="params">
@@ -646,7 +646,7 @@ structure { error, request, body }.</p>
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js">components/envelopes.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L108">lineno 108</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L194">lineno 194</a>
 </li>
 </ul></dd>
 </dl>
@@ -702,9 +702,9 @@ structure { error, request, body }.</p>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js">components/envelope.js</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js">components/envelopes.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js#L111">lineno 111</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L564">lineno 564</a>
 </li>
 </ul></dd>
 </dl>
@@ -762,7 +762,7 @@ structure { error, request, body }.</p>
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js">components/envelopes.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L130">lineno 130</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L216">lineno 216</a>
 </li>
 </ul></dd>
 </dl>
@@ -1051,9 +1051,9 @@ name - shortcut for planName which is redundant plan.planName. :)</p>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js">components/envelope.js</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js">components/envelopes.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js#L318">lineno 318</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L771">lineno 771</a>
 </li>
 </ul></dd>
 </dl>
@@ -1183,9 +1183,9 @@ attach the Certificate of Completion (CoC) into the returned PDF.</p></td>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js">components/envelope.js</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js">components/envelopes.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js#L142">lineno 142</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L595">lineno 595</a>
 </li>
 </ul></dd>
 </dl>
@@ -1262,9 +1262,9 @@ attach the Certificate of Completion (CoC) into the returned PDF.</p></td>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js">components/envelope.js</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js">components/envelopes.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js#L172">lineno 172</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L625">lineno 625</a>
 </li>
 </ul></dd>
 </dl>
@@ -1437,9 +1437,9 @@ for the envelope sender.</p>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js">components/envelope.js</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js">components/envelopes.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js#L257">lineno 257</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L710">lineno 710</a>
 </li>
 </ul></dd>
 </dl>
@@ -1679,7 +1679,7 @@ structure of the event notification request in the DS API.</p></td>
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js">components/envelopes.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L279">lineno 279</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L365">lineno 365</a>
 </li>
 </ul></dd>
 </dl>
@@ -1890,7 +1890,7 @@ a recipient object please visit: <a>https://www.docusign.com/p/RESTAPIGuide/REST
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js">components/envelopes.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L167">lineno 167</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L253">lineno 253</a>
 </li>
 </ul></dd>
 </dl>
@@ -1961,9 +1961,9 @@ https://www.docusign.com/p/RESTAPIGuide/RESTAPIGuide.htm#REST API References/Sen
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js">components/envelope.js</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js">components/envelopes.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelope.js#L217">lineno 217</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L670">lineno 670</a>
 </li>
 </ul></dd>
 </dl>

@@ -28,7 +28,7 @@ Envelopes
 </dt>
 <dd>
 <div class="description">
-<p>Gets a list of envelopes starting from the designated date backwards</p>
+<p>Gets the DocuSign Embedded Dashboard view</p>
 </div>
 <h5>Parameters:</h5>
 <table class="params">
@@ -55,7 +55,7 @@ Envelopes
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js">components/envelopes.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L21">lineno 21</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L22">lineno 22</a>
 </li>
 </ul></dd>
 </dl>
@@ -99,7 +99,7 @@ Envelopes
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js">components/envelopes.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L33">lineno 33</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L34">lineno 34</a>
 </li>
 </ul></dd>
 </dl>
@@ -274,7 +274,7 @@ structure of the event notification request in the DS API.</p></td>
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js">components/envelopes.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L73">lineno 73</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L74">lineno 74</a>
 </li>
 </ul></dd>
 </dl>
@@ -361,7 +361,7 @@ a recipient object please visit: <a>https://www.docusign.com/p/RESTAPIGuide/REST
 <li>
 <a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js">components/envelopes.js</a>
 <span>, </span>
-<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L92">lineno 92</a>
+<a href="https://github.com/docusign/DocuSign-Node-Client/blob/master/components/envelopes.js#L93">lineno 93</a>
 </li>
 </ul></dd>
 </dl>
